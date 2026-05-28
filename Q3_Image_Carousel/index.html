@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 Image Carousel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="carousel-section" aria-labelledby="carousel-title">
+      <div class="heading">
+        <p class="eyebrow">Question 3</p>
+        <h1 id="carousel-title">Product Image Carousel</h1>
+      </div>
+
+      <div class="carousel" id="carousel" aria-label="Product image carousel">
+        <button class="nav-button previous" id="prevButton" type="button" aria-label="Previous image">&#10094;</button>
+
+        <div class="slide-window">
+          <div class="slides" id="slides">
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80" alt="Silver laptop on a desk">
+              <figcaption>Workspace Laptop</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80" alt="Black wireless headphones">
+              <figcaption>Wireless Headphones</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80" alt="Minimal wrist watch">
+              <figcaption>Classic Watch</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80" alt="Red sneakers">
+              <figcaption>Running Sneakers</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <button class="nav-button next" id="nextButton" type="button" aria-label="Next image">&#10095;</button>
+      </div>
+
+      <div class="dots" id="dots" aria-label="Carousel indicators"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

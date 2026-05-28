@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 Character Limit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="composer" aria-labelledby="composer-title">
+      <p class="eyebrow">Question 2</p>
+      <h1 id="composer-title">Create a Post</h1>
+
+      <form id="postForm">
+        <label for="postText">Your message</label>
+        <textarea id="postText" maxlength="200" placeholder="Share a short update or review..." rows="7"></textarea>
+
+        <div class="composer-footer">
+          <p id="counter" class="counter" aria-live="polite">200 characters remaining</p>
+          <button id="submitButton" type="submit" disabled>Submit</button>
+        </div>
+      </form>
+
+      <article class="preview" id="preview" hidden>
+        <h2>Submitted Text</h2>
+        <p id="previewText"></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
