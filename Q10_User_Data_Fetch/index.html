@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q10 User Data Fetch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Question 10</p>
+        <h1>User Directory</h1>
+        <p>Fetch user data from a mock API, show a loading state, and render dashboard-style user cards.</p>
+      </div>
+      <button id="reloadUsers" type="button">Reload Users</button>
+    </header>
+
+    <section class="status-panel" id="loadingState" aria-live="polite" hidden>
+      <div class="spinner"></div>
+      Fetching users from mock API...
+    </section>
+
+    <section class="user-grid" id="userGrid" aria-label="Fetched user cards"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

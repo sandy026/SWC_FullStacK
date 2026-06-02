@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q7 Infinite Scrolling Feed</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="feed-header">
+      <div>
+        <p class="eyebrow">Question 7</p>
+        <h1>Infinite Scrolling Feed</h1>
+        <p>New posts load automatically when you scroll near the bottom. API calls are simulated with a delay.</p>
+      </div>
+      <span class="count-pill" id="postCount" aria-live="polite"></span>
+    </header>
+
+    <section class="feed" id="feed" aria-label="Generated content feed"></section>
+
+    <div class="loader" id="loader" aria-live="polite" hidden>
+      <span></span>
+      <span></span>
+      <span></span>
+      Loading more posts...
+    </div>
+
+    <p class="end-message" id="endMessage" hidden>You reached the end of the sample feed.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

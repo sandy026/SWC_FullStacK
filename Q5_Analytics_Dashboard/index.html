@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="dashboard-shell">
+    <header class="dashboard-header">
+      <div>
+        <p class="eyebrow">Question 5</p>
+        <h1>Analytics Operations Dashboard</h1>
+        <p class="header-copy">A responsive admin-style dashboard with tabs, KPIs, a data table, a delegated list, and a draggable Kanban board.</p>
+      </div>
+      <div class="header-actions" aria-label="Dashboard actions">
+        <button class="secondary-button" type="button">Export</button>
+        <button class="primary-button" type="button">Refresh Data</button>
+      </div>
+    </header>
+
+    <section class="tabs-panel" aria-label="Dashboard sections">
+      <div class="tab-list" role="tablist" aria-label="Content sections">
+        <button class="tab-button is-active" id="tab-overview" role="tab" type="button" aria-selected="true" aria-controls="panel-overview" data-tab="overview">Overview</button>
+        <button class="tab-button" id="tab-details" role="tab" type="button" aria-selected="false" aria-controls="panel-details" data-tab="details">Details</button>
+        <button class="tab-button" id="tab-settings" role="tab" type="button" aria-selected="false" aria-controls="panel-settings" data-tab="settings">Settings</button>
+      </div>
+
+      <section class="tab-panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" data-panel="overview">
+        <div class="kpi-grid" aria-label="Key performance indicators">
+          <article class="kpi-card">
+            <span class="kpi-label">Revenue</span>
+            <strong>$128.4K</strong>
+            <span class="trend positive">+12.8% this month</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Orders</span>
+            <strong>8,420</strong>
+            <span class="trend positive">+746 new orders</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Conversion</span>
+            <strong>6.9%</strong>
+            <span class="trend neutral">Stable over 7 days</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Open Tickets</span>
+            <strong>34</strong>
+            <span class="trend negative">8 need review</span>
+          </article>
+        </div>
+
+        <div class="content-grid">
+          <section class="table-section" aria-labelledby="table-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Performance</p>
+                <h2 id="table-title">Channel Breakdown</h2>
+              </div>
+              <span class="status-pill">Live</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Channel</th>
+                    <th>Sessions</th>
+                    <th>Revenue</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Organic Search</td>
+                    <td>32,410</td>
+                    <td>$48,980</td>
+                    <td><span class="badge good">Growing</span></td>
+                  </tr>
+                  <tr>
+                    <td>Marketplace</td>
+                    <td>21,906</td>
+                    <td>$41,300</td>
+                    <td><span class="badge good">Healthy</span></td>
+                  </tr>
+                  <tr>
+                    <td>Paid Ads</td>
+                    <td>14,220</td>
+                    <td>$26,710</td>
+                    <td><span class="badge warn">Watch</span></td>
+                  </tr>
+                  <tr>
+                    <td>Email</td>
+                    <td>9,845</td>
+                    <td>$11,410</td>
+                    <td><span class="badge good">Healthy</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="insight-panel" aria-labelledby="insight-title">
+            <p class="eyebrow">Insights</p>
+            <h2 id="insight-title">Weekly Focus</h2>
+            <ul class="insight-list">
+              <li><span></span> Prioritize delayed enterprise renewals.</li>
+              <li><span></span> Review paid ad spend for low-margin regions.</li>
+              <li><span></span> Keep marketplace catalog refreshes on schedule.</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="panel-details" role="tabpanel" aria-labelledby="tab-details" data-panel="details" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Delegated Events</p>
+            <h2>Large Notification Feed</h2>
+          </div>
+          <p class="item-count" id="itemCount" aria-live="polite"></p>
+        </div>
+        <div class="feed-toolbar">
+          <input id="itemSearch" type="search" placeholder="Filter rendered items" aria-label="Filter rendered items">
+          <button class="secondary-button" id="resetItems" type="button">Reset 1000 Items</button>
+        </div>
+        <ul class="large-list" id="largeList" aria-label="Large generated item list"></ul>
+      </section>
+
+      <section class="tab-panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" data-panel="settings" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Workflow</p>
+            <h2>Team Kanban Board</h2>
+          </div>
+          <span class="drag-status" id="dragStatus" aria-live="polite">Drag cards between columns.</span>
+        </div>
+
+        <div class="kanban-board" id="kanbanBoard">
+          <section class="kanban-column" data-column="todo" aria-labelledby="todo-title">
+            <h3 id="todo-title">To Do</h3>
+            <div class="task-list" data-column-list="todo">
+              <article class="task-card" draggable="true" data-task-id="task-1">Audit analytics filters</article>
+              <article class="task-card" draggable="true" data-task-id="task-2">Prepare campaign report</article>
+              <article class="task-card" draggable="true" data-task-id="task-3">Update dashboard copy</article>
+            </div>
+          </section>
+          <section class="kanban-column" data-column="progress" aria-labelledby="progress-title">
+            <h3 id="progress-title">In Progress</h3>
+            <div class="task-list" data-column-list="progress">
+              <article class="task-card" draggable="true" data-task-id="task-4">Validate revenue table</article>
+              <article class="task-card" draggable="true" data-task-id="task-5">Review onboarding funnel</article>
+            </div>
+          </section>
+          <section class="kanban-column" data-column="done" aria-labelledby="done-title">
+            <h3 id="done-title">Done</h3>
+            <div class="task-list" data-column-list="done">
+              <article class="task-card" draggable="true" data-task-id="task-6">Publish KPI snapshot</article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

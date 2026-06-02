@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q13 Netflix Homepage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Netflix homepage navigation">
+      <a class="logo" href="#" aria-label="Netflix home">NETFLIX</a>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">TV Shows</a>
+        <a href="#">Movies</a>
+        <a href="#">New & Popular</a>
+        <a href="#">My List</a>
+      </div>
+      <button class="profile-button" type="button">S</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-overlay">
+        <p class="series-label">Netstream Original</p>
+        <h1 id="hero-title">Midnight Signal</h1>
+        <p class="hero-copy">A detective follows a coded transmission through a rain-lit city, uncovering a conspiracy before sunrise.</p>
+        <div class="hero-actions">
+          <button class="play-button" type="button">Play</button>
+          <button class="info-button" type="button">More Info</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="trending-title">
+      <div class="row-heading">
+        <h2 id="trending-title">Trending Now</h2>
+        <div class="row-controls">
+          <button type="button" data-scroll-row="trending" data-direction="-1" aria-label="Scroll Trending Now left">‹</button>
+          <button type="button" data-scroll-row="trending" data-direction="1" aria-label="Scroll Trending Now right">›</button>
+        </div>
+      </div>
+      <div class="poster-row" id="trending">
+        <article class="poster-card"><img src="assets/poster-01.png" alt="Night Run poster"><span>Night Run</span></article>
+        <article class="poster-card"><img src="assets/poster-02.png" alt="Signal 9 poster"><span>Signal 9</span></article>
+        <article class="poster-card"><img src="assets/poster-03.png" alt="Red Harbor poster"><span>Red Harbor</span></article>
+        <article class="poster-card"><img src="assets/poster-04.png" alt="Metro Pulse poster"><span>Metro Pulse</span></article>
+        <article class="poster-card"><img src="assets/poster-05.png" alt="Cold Case poster"><span>Cold Case</span></article>
+        <article class="poster-card"><img src="assets/poster-06.png" alt="The Vault poster"><span>The Vault</span></article>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="originals-title">
+      <div class="row-heading">
+        <h2 id="originals-title">Netstream Originals</h2>
+        <div class="row-controls">
+          <button type="button" data-scroll-row="originals" data-direction="-1" aria-label="Scroll Originals left">‹</button>
+          <button type="button" data-scroll-row="originals" data-direction="1" aria-label="Scroll Originals right">›</button>
+        </div>
+      </div>
+      <div class="poster-row" id="originals">
+        <article class="poster-card"><img src="assets/poster-07.png" alt="Afterlight poster"><span>Afterlight</span></article>
+        <article class="poster-card"><img src="assets/poster-08.png" alt="Deep Static poster"><span>Deep Static</span></article>
+        <article class="poster-card"><img src="assets/poster-09.png" alt="Royal Edge poster"><span>Royal Edge</span></article>
+        <article class="poster-card"><img src="assets/poster-10.png" alt="Skyline poster"><span>Skyline</span></article>
+        <article class="poster-card"><img src="assets/poster-11.png" alt="Last Orbit poster"><span>Last Orbit</span></article>
+        <article class="poster-card"><img src="assets/poster-12.png" alt="Shadow Crew poster"><span>Shadow Crew</span></article>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="watch-title">
+      <div class="row-heading">
+        <h2 id="watch-title">Because You Watched Thrillers</h2>
+        <div class="row-controls">
+          <button type="button" data-scroll-row="watchlist" data-direction="-1" aria-label="Scroll watch recommendations left">‹</button>
+          <button type="button" data-scroll-row="watchlist" data-direction="1" aria-label="Scroll watch recommendations right">›</button>
+        </div>
+      </div>
+      <div class="poster-row" id="watchlist">
+        <article class="poster-card"><img src="assets/poster-02.png" alt="Signal 9 poster"><span>Signal 9</span></article>
+        <article class="poster-card"><img src="assets/poster-06.png" alt="The Vault poster"><span>The Vault</span></article>
+        <article class="poster-card"><img src="assets/poster-11.png" alt="Last Orbit poster"><span>Last Orbit</span></article>
+        <article class="poster-card"><img src="assets/poster-03.png" alt="Red Harbor poster"><span>Red Harbor</span></article>
+        <article class="poster-card"><img src="assets/poster-08.png" alt="Deep Static poster"><span>Deep Static</span></article>
+        <article class="poster-card"><img src="assets/poster-01.png" alt="Night Run poster"><span>Night Run</span></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
